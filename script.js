@@ -27,14 +27,16 @@ const students = [{
 })();
 
 function getGradeForAScore(score) {
-    if (score > 70)
+    if (score > 80)
         return 'A';
-    else if (score > 60)
+    else if (score > 65)
         return 'B';
     else if (score > 50)
         return 'C';
-    else
+    else if (score > 40)
         return 'D';
+    else
+        return 'E';
 }
 
 function printStudentsProfile(){
